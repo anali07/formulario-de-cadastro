@@ -1,25 +1,35 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> JOGO DA MEMÓRIA </title>
-    <link rel="stylesheet" href="style.css">
-</head>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="=device-width, initial-scale=1.0">
+       <link rel="shortcut icon" href="https://th.bing.com/th/id/OIP.jJRE4BD9EajBljQbGOTmRgHaHa?w=208&h=208&c=7&r=0&o=5&dpr=1.3&pid=1.7" type="image/x-icon">
+        <link rel="stylesheet" href="style.css">
+        <title> Index </title>
+    </head>
+    <body>
+        <div class="container-form"> 
+            <h1> Cadastre-se aqui !! </h1>
+            <form>
+                <div class="conteudo-form">
 
-<body>
+                    <label for="Nome"> Nome </label> <!--conecta com o input ao clicar em "Nome" apenas se tiver com id "Nome" !-->
+                    <input type="text" id="Nome" placeholder="Digite seu nome">  <!-- placeholder nome dentro do input ( input caixinha para "cadastro")-->
+    
+                    <label for="Email"> Email </label>
+                    <input type="email" id="Email" placeholder="Digite seu email">
+    
+                    <label for="Senha"> Senha </label>
+                    <input type="password" Id="Senha" placeholder="Crie uma senha">
+    
+                    <label for="Confirme sua senha"> Confirme sua senha </label>
+                    <input type="password" id="Confirme sua senha" placeholder="Confirme sua senha">
+                </div>
 
-        <!-- container pricipal -->
-    <div class="game-container"> 
-        <h1> JOGO DA MEMÓRIA </h1>
+                <input type="submit" value="Enviar" class="Enviar"> <!-- submit é um cod para criar botão e value para deixar palavra dentro do botão-->
 
-            <!-- tabulreiro de cartas -->
-        <div class="board" id="board"> </div>
-        <button id="restart-btn"> restart </button>
-    </div>
+            </form>
+        </div>
+    </body>
 
-
-    <script src="script.js"> </script>
-</body>
-
-</html>
+    </html>
