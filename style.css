@@ -20,13 +20,13 @@ body {
     height: 600px;
     border: 1px solid rgb(19, 8, 62);
     border-radius: 25px; /* deixa bordas redondas*/
-    box-shadow: 0 6px 20px rgb(235, 198, 35); /* deixa estlização de sombra*/ 
-    color: white;
+    box-shadow: 0 6px 20px rgb(211, 175, 56); /* deixa estlização de sombra*/ 
+    color: white;       
     font-family: arial, Arial, Helvetica, sans-serif;
 }
 
 .container-form h1 {
-    color: rgb(134, 213, 255);
+    color: rgb(169, 144, 20);
 }
 
 .container-form form {
@@ -44,7 +44,7 @@ body {
     display: flex;
     gap: 10px;
     flex-direction: column; 
-    color: white;
+    color: rgb(217, 196, 90);
 }
 
 input {
@@ -57,7 +57,7 @@ input {
     background-color: transparent;
     border: 1px solid rgb(235, 198, 35);
     transition: .3s;
-    color: rgb(26, 175, 249);
+    color: rgb(255, 255, 255);
 }
 
 input:focus {
@@ -72,7 +72,7 @@ input:focus {
 .Enviar {
     width: 50%;
     margin-top: 70px;
-    color: rgb(255, 255, 255) ;
+    color: rgb(169, 144, 20);
     cursor: pointer;
     transition: .3s
 }
@@ -80,4 +80,5 @@ input:focus {
 .Enviar:hover {
     background: rgba(0, 0, 0, 0.1);
     transform: scale(1.012);
+
 }
