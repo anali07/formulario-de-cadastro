@@ -11,6 +11,12 @@ body {
     background: linear-gradient(to right, rgb(6, 1, 27), rgb(62, 41, 159) ) no-repeat;
 }
 
+h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .container-form {
     display: flex;
     flex-direction: column;
